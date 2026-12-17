@@ -1,0 +1,17 @@
+{
+  "name": "Mordsrätsel",
+  "short_name": "Mordsrätsel",
+  "description": "Logikrätsel für Detektive – allein oder gegeneinander auf Zeit.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#4d6396",
+  "theme_color": "#4d6396",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
